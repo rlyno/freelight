@@ -1,0 +1,30 @@
+Hak Cipta (c) 2026 rlyno.
+Seluruh hak dilindungi undang-undang. / All rights reserved.
+
+Freelight adalah perangkat lunak berpemilik. Kode sumbernya tidak dipublikasikan,
+dan tidak ada izin diberikan untuk menyalin, mengubah, menggabungkan,
+menerbitkan, mendistribusikan, mensublisensikan, atau menjual salinan perangkat
+lunak ini maupun bagian mana pun darinya, kecuali dengan izin tertulis dari
+pemegang hak cipta.
+
+Aplikasi yang didistribusikan dalam bentuk biner (.dmg) boleh dipakai untuk
+keperluan pribadi maupun di dalam organisasi. Yang tidak diizinkan tanpa izin
+tertulis: membongkar, merekayasa balik, atau mendistribusikan ulang binernya.
+
+PERANGKAT LUNAK INI DISEDIAKAN "APA ADANYA", TANPA JAMINAN DALAM BENTUK APA PUN,
+TERSURAT MAUPUN TERSIRAT, TERMASUK NAMUN TIDAK TERBATAS PADA JAMINAN KELAYAKAN
+JUAL, KESESUAIAN UNTUK TUJUAN TERTENTU, DAN TANPA PELANGGARAN HAK. DALAM KEADAAN
+APA PUN PEMEGANG HAK CIPTA TIDAK BERTANGGUNG JAWAB ATAS KLAIM, KERUSAKAN, ATAU
+KEWAJIBAN LAIN, BAIK DALAM TINDAKAN KONTRAK, PERBUATAN MELAWAN HUKUM, MAUPUN
+LAINNYA, YANG TIMBUL DARI ATAU BERKAITAN DENGAN PERANGKAT LUNAK INI ATAU
+PENGGUNAANNYA.
+
+---
+
+KOMPONEN PIHAK KETIGA
+
+Freelight memakai komponen open source yang **tidak** tunduk pada ketentuan di
+atas dan tetap berlisensi aslinya, antara lain ikon withicons Suite oleh
+Evergrow (MIT), Tauri, React, dan pustaka Rust/npm lain (umumnya MIT dan/atau
+Apache-2.0). Pemberitahuan hak cipta komponen tersebut disertakan bersama
+rilisnya.

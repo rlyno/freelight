@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#142C5C"/>
+      <stop offset="1" stop-color="#060E26"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ECFEFF"/>
+      <stop offset="0.5" stop-color="#5EEAFF"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <clipPath id="tile">
+      <rect x="100" y="100" width="824" height="824" rx="190"/>
+    </clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#bg)"/>
+  <!-- Four-point spark: the "light" in Freelight, with a soft cyan halo -->
+  <g clip-path="url(#tile)" filter="url(#glow)" fill="#38E8FF" opacity="0.8">
+    <path d="M512 232 C540 400 600 468 764 512 C600 556 540 624 512 792 C484 624 424 556 260 512 C424 468 484 400 512 232 Z"/>
+    <circle cx="726" cy="300" r="38"/>
+  </g>
+  <path d="M512 232 C540 400 600 468 764 512 C600 556 540 624 512 792 C484 624 424 556 260 512 C424 468 484 400 512 232 Z" fill="url(#spark)"/>
+  <circle cx="726" cy="300" r="38" fill="#5EEAFF"/>
+</svg>
