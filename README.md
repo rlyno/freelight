@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rlyno/freelight/releases/latest"><b>Unduh v0.3.0</b></a>
+  <a href="https://github.com/rlyno/freelight/releases/latest"><b>Unduh v0.3.1</b></a>
   &nbsp;·&nbsp; macOS 11 atau lebih baru &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Gratis
 </p>
 
@@ -58,6 +58,7 @@ menyentuh jaringan untuk mengambil kurs mata uang publik (bisa dimatikan di Peng
 | **Kamus** | Ketik `define kata` untuk membaca artinya dari kamus macOS |
 | **Quicklinks & skrip** | `g tauri`, `yt lofi`, atau tautan buatan sendiri. Skrip Bash, Python, atau Node di folder skrip jadi perintah |
 | **Clean Keyboard & sistem** | Kunci keyboard dengan pilihan durasi (15 detik – 24 jam / *Forever*, buka dengan `⌃U`) untuk mengelap keyboard, pemilih emoji, volume, media, kunci layar, dan lainnya |
+| **Pembaruan otomatis** | Deteksi rilis baru di latar belakang + notifikasi macOS, unduh `.dmg` tanpa mengganggu aktivitas, dan **Install & Restart** langsung dari launcher atau Pengaturan |
 
 Tiap perintah bisa diberi **alias**, **hotkey**, atau dijadikan **favorit** lewat `⌘K`.
 
