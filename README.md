@@ -17,6 +17,10 @@
   <a href="https://github.com/rlyno/freelight/releases/latest">
     <img src="https://img.shields.io/badge/Unduh_v0.3.1-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Unduh Freelight v0.3.1">
   </a>
+  &nbsp;
+  <a href="https://freelight.rlyno.web.id/">
+    <img src="https://img.shields.io/badge/Situs_Web-freelight.rlyno.web.id-1c1c1e?style=for-the-badge&logo=safari&logoColor=white" alt="Situs web Freelight">
+  </a>
 </p>
 
 <p align="center">
@@ -101,6 +105,8 @@ Setiap perintah bisa diberi **alias**, **hotkey**, atau dijadikan **favorit** le
 
 ## Unduh
 
+Lihat fitur lengkap, demo, dan info terbaru di **[freelight.rlyno.web.id](https://freelight.rlyno.web.id/)**, atau langsung pasang:
+
 1. Unduh berkas `.dmg` dari [halaman rilis terbaru](https://github.com/rlyno/freelight/releases/latest).
 2. Buka `.dmg`, lalu seret **Freelight** ke folder **Applications**.
 3. Buka **Terminal**, salin-tempel baris ini, lalu tekan Enter:
@@ -144,4 +150,5 @@ Freelight gratis dipakai, tetapi bukan perangkat lunak open source. Lihat [LICEN
 Repo ini hanya berisi halaman unduhan dan berkas rilis.
 
 Ikon dari [withicons Suite](https://github.com/withevergrow/withicons) oleh Evergrow (MIT).
+Situs resmi: [freelight.rlyno.web.id](https://freelight.rlyno.web.id/).
 Freelight adalah proyek independen dan tidak berafiliasi dengan Raycast.
