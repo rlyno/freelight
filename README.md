@@ -6,11 +6,12 @@
 
 <p align="center">
   Launcher untuk Mac yang dikendalikan dari keyboard. Satu hotkey untuk membuka aplikasi, menghitung,
-  mencari berkas, membuka riwayat papan klip, menata jendela, dan menjalankan perintah Anda sendiri.
+  mencari berkas, membuka riwayat papan klip, menata jendela, melihat kilas balik tahunan, dan
+  menjalankan perintah Anda sendiri.
 </p>
 
 <p align="center">
-  <a href="https://github.com/rlyno/freelight/releases/latest"><b>Unduh versi terbaru</b></a>
+  <a href="https://github.com/rlyno/freelight/releases/latest"><b>Unduh v0.3.0</b></a>
   &nbsp;·&nbsp; macOS 11 atau lebih baru &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Gratis
 </p>
 
@@ -31,27 +32,32 @@ menyentuh jaringan untuk mengambil kurs mata uang publik (bisa dimatikan di Peng
    xattr -rd com.apple.quarantine /Applications/Freelight.app
    ```
 
-4. Buka Freelight, lalu tekan `⌥ Space`. Bila hotkey itu sudah dipakai aplikasi lain, Freelight
+4. Buka Freelight — layar **Welcome** akan memandu izin satu kali di awal (*Accessibility*,
+   *Input Monitoring* opsional, dan opsi *File Search*).
+5. Tekan `⌥ Space` untuk membuka launcher. Bila hotkey itu sudah dipakai aplikasi lain, Freelight
    membuka Pengaturan supaya Anda bisa memilih yang lain (misalnya `⌘ Space`).
 
-Langkah 3 sifatnya **sementara**: ia menghapus tanda *quarantine* yang dipasang macOS pada aplikasi
-unduhan. Tidak mau menyentuh Terminal? Lewati langkah itu, buka Freelight, lalu saat macOS
-menolaknya buka **System Settings → Privacy & Security** dan tekan **Open Anyway**.
+> **Catatan macOS:** Karena Freelight didistribusikan gratis tanpa sertifikat Apple Developer
+> berbayar, langkah 3 menghapus tanda *quarantine* pada unduhan baru (atau lewat **System Settings →
+> Privacy & Security → Open Anyway**). Setelah memperbarui ke versi baru, bila Accessibility masih
+> terbaca belum aktif di Pengaturan, hapus Freelight dengan tombol `–` lalu tambahkan lagi.
 
 ## Yang bisa dilakukan
 
 | | |
 | --- | --- |
-| **Aplikasi & berkas** | Pencarian fuzzy dengan singkatan (`vsc` → Visual Studio Code), diurutkan menurut seberapa sering dan baru Anda memakainya. Folder dan berkas di folder rumah ikut muncul |
+| **Spotlight Liquid Glass** | Di macOS 26+, tampil sebagai bar pencarian melayang dengan 4 tombol pintas ruang lingkup (`⌘1`–`⌘4`) yang melebur mulus saat mengetik. Mendukung gaya **Frosted** & **Clear** serta pilihan **Glass Tint** |
+| **Aplikasi & berkas** | Pencarian fuzzy dengan singkatan (`vsc` → Visual Studio Code), diurutkan menurut frekuensi & kebaruan. Indeks folder dan berkas di folder rumah bisa diaktifkan/matikan di Pengaturan |
+| **Freelight Wrapped** | Kilas balik tahunan lokal langsung di Mac: statistik pemakaian, aplikasi teratas dengan ikon macOS asli, integrasi **Calendar**, **10 wallpaper 3D kaca optik dinamis** (2560×1600) yang menyesuaikan stats Anda, **Privacy mode** (`P`), dan simpan gambar (`⌘S`) |
 | **Kalkulator** | `12*(3+4)`, persen, satuan, mata uang, plus waktu dan tanggal: `3pm jakarta in tokyo`, `today + 45 days`, `days until dec 25`. Jawaban yang disalin tersimpan di **Calculator History** |
-| **Papan klip** | Riwayat teks, gambar, tautan, dan warna yang bisa dicari dan disematkan. Isian yang ditandai rahasia oleh pengelola kata sandi tidak pernah disimpan |
+| **Papan klip** | Riwayat teks, gambar, tautan, dan warna yang bisa dicari, disematkan, diatur masa simpan, serta daftar aplikasi yang diabaikan (mis. password manager) |
 | **Snippets** | Teks yang sering diketik, dengan kata kunci seperti `;alamat` yang langsung mengembang di aplikasi apa pun |
 | **Jendela** | Setengah, sepertiga, seperempat, maksimal, tengah, pindah layar, dan **Switch Windows** untuk melompat ke jendela mana pun |
 | **Menu aplikasi** | Jalankan perintah menu aplikasi yang sedang dipakai dengan mengetik namanya |
 | **Apple Shortcuts** | Shortcuts Anda muncul di pencarian dan bisa dijalankan langsung |
 | **Kamus** | Ketik `define kata` untuk membaca artinya dari kamus macOS |
 | **Quicklinks & skrip** | `g tauri`, `yt lofi`, atau tautan buatan sendiri. Skrip Bash, Python, atau Node di folder skrip jadi perintah |
-| **Emoji & perintah sistem** | Pemilih emoji, volume, media, kunci layar, Clean Keyboard untuk mengelap keyboard, dan lainnya |
+| **Clean Keyboard & sistem** | Kunci keyboard dengan pilihan durasi (15 detik – 24 jam / *Forever*, buka dengan `⌃U`) untuk mengelap keyboard, pemilih emoji, volume, media, kunci layar, dan lainnya |
 
 Tiap perintah bisa diberi **alias**, **hotkey**, atau dijadikan **favorit** lewat `⌘K`.
 
@@ -60,10 +66,12 @@ Tiap perintah bisa diberi **alias**, **hotkey**, atau dijadikan **favorit** lewa
 | Pintasan | Fungsi |
 | --- | --- |
 | `⌥ Space` | Buka / tutup Freelight (bisa diubah) |
+| `⌘ 1` – `⌘ 4` | Langsung masuk ke Applications, Files, Commands, atau Clipboard History |
 | `↑` `↓` | Pindah pilihan; `↑` di kolom kosong memanggil pencarian sebelumnya |
 | `↵` | Jalankan aksi utama |
 | `⌘ K` | Semua aksi untuk item terpilih |
 | `⌘ ,` | Pengaturan |
+| `⌃ U` | Buka kunci Clean Keyboard |
 | `esc` | Kosongkan pencarian, kembali, atau tutup |
 
 ## Lisensi
