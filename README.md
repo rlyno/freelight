@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/rlyno/freelight/releases/latest">
-    <img src="https://img.shields.io/badge/Unduh_v0.3.1-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Unduh Freelight v0.3.1">
+    <img src="https://img.shields.io/badge/Unduh_v0.4.0-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Unduh Freelight v0.4.0">
   </a>
   &nbsp;
   <a href="https://freelight.rlyno.web.id/">
@@ -62,8 +62,8 @@
     </td>
     <td width="33%" valign="top">
       <h3>🔒 Tetap di Mac Anda</h3>
-      Tanpa akun, tanpa telemetri, tanpa iklan. Satu-satunya koneksi keluar adalah kurs mata uang
-      publik — dan itu pun bisa dimatikan.
+      Tanpa akun, tanpa telemetri, tanpa iklan. Koneksi keluar hanya untuk kurs mata uang
+      dan cek pembaruan, dan keduanya bisa dimatikan.
     </td>
     <td width="33%" valign="top">
       <h3>🧩 Bisa diperluas</h3>
@@ -80,15 +80,17 @@
 | **Spotlight Liquid Glass** | Di macOS 26+, tampil sebagai bilah pencarian melayang dengan 4 tombol ruang lingkup (`⌘1`–`⌘4`) yang melebur mulus saat mengetik. Tersedia gaya **Frosted** dan **Clear**, plus **Glass Tint** |
 | **Aplikasi & berkas** | Pencarian fuzzy dengan singkatan (`vsc` → Visual Studio Code), diurutkan menurut frekuensi dan kebaruan. Indeks folder rumah bisa dinyalakan atau dimatikan |
 | **Kalkulator** | `12*(3+4)`, persen, satuan, mata uang, waktu, dan tanggal: `3pm jakarta in tokyo`, `today + 45 days`, `days until dec 25`. Jawaban yang disalin tersimpan di **Calculator History** |
-| **Papan klip** | Riwayat teks, gambar, tautan, dan warna yang bisa dicari, disematkan, diatur masa simpannya, serta daftar aplikasi yang diabaikan (mis. password manager) |
-| **Freelight Wrapped** | Kilas balik tahunan yang dibuat lokal di Mac: statistik pemakaian, aplikasi teratas dengan ikon asli macOS, integrasi **Calendar**, **10 wallpaper 3D kaca optik** (2560×1600), **Privacy mode** (`P`), dan simpan gambar (`⌘S`) |
+| **Papan klip** | Riwayat teks, gambar, berkas, tautan, dan warna yang bisa dicari, disematkan, diatur masa simpannya, serta daftar aplikasi yang diabaikan (mis. password manager). **Paste Sequentially** menempel beberapa salinan secara berurutan |
+| **Freelight Wrapped** | Kilas balik tahunan yang dibuat lokal di Mac: statistik pemakaian, aplikasi teratas dengan ikon asli macOS, integrasi **Calendar**, **10 wallpaper 3D kaca optik** (2560×1600), **Privacy mode** (`P`), simpan gambar (`⌘S`), serta gambar dan video 9:16 untuk Story |
 | **Jendela** | Setengah, sepertiga, seperempat, maksimal, tengah, pindah layar, dan **Switch Windows** untuk melompat ke jendela mana pun |
-| **Snippets** | Teks yang sering diketik, dipanggil lewat kata kunci seperti `;alamat`, langsung mengembang di aplikasi apa pun |
+| **Snippets** | Teks yang sering diketik, dipanggil lewat kata kunci seperti `;alamat`, langsung mengembang di aplikasi apa pun. Mendukung `{selection}` dan bisa dimatikan per aplikasi |
 | **Menu aplikasi** | Jalankan perintah menu dari aplikasi yang sedang aktif hanya dengan mengetik namanya |
 | **Apple Shortcuts** | Shortcuts Anda muncul di hasil pencarian dan bisa dijalankan langsung dari launcher |
 | **Kamus** | Ketik `define kata` untuk membaca artinya dari kamus bawaan macOS |
 | **Quicklinks & skrip** | `g tauri`, `yt lofi`, atau tautan buatan sendiri. Skrip Bash, Python, dan Node di folder skrip otomatis menjadi perintah |
 | **Clean Keyboard & sistem** | Kunci keyboard dengan durasi pilihan (15 detik – 24 jam / *Forever*, buka dengan `⌃U`) untuk mengelap keyboard, plus pemilih emoji, volume, media, dan kunci layar |
+| **Tema & tampilan** | **Theme Studio** dengan tema siap pakai atau warna sendiri, dan **Compact Mode** yang hanya menampilkan bilah pencarian |
+| **Ekspor & impor** | Pengaturan, snippet, dan quicklink dalam satu berkas JSON, dengan pratinjau sebelum diimpor. Riwayat papan klip tidak pernah ikut |
 | **Pembaruan otomatis** | Deteksi rilis baru di latar belakang, notifikasi macOS, unduh `.dmg` tanpa mengganggu aktivitas, lalu **Install & Restart** langsung dari launcher |
 
 Setiap perintah bisa diberi **alias**, **hotkey**, atau dijadikan **favorit** lewat `⌘K`.
@@ -122,8 +124,9 @@ Lihat fitur lengkap, demo, dan info terbaru di **[freelight.rlyno.web.id](https:
 
 > **Catatan macOS** — Karena Freelight didistribusikan gratis tanpa sertifikat Apple Developer
 > berbayar, langkah 3 menghapus tanda *quarantine* pada unduhan baru (alternatifnya lewat
-> **System Settings → Privacy & Security → Open Anyway**). Setelah memperbarui ke versi baru, bila
-> Accessibility masih terbaca belum aktif, hapus Freelight dengan tombol `–` lalu tambahkan lagi.
+> **System Settings → Privacy & Security → Open Anyway**). Setelah memperbarui ke versi baru,
+> macOS meminta izin Accessibility sekali lagi: buka **Permissions** di Freelight, tekan
+> **Grant Access**, lalu nyalakan Freelight.
 
 ## Pintasan
 
@@ -142,7 +145,8 @@ Lihat fitur lengkap, demo, dan info terbaru di **[freelight.rlyno.web.id](https:
 
 Freelight tidak membuat akun dan tidak mengirim data pemakaian ke mana pun. Riwayat papan klip,
 statistik Wrapped, dan indeks berkas disimpan di Mac Anda. Koneksi jaringan hanya dipakai untuk
-mengambil kurs mata uang publik dan memeriksa pembaruan — keduanya bisa dimatikan di Pengaturan.
+mengambil kurs mata uang publik dan memeriksa pembaruan — keduanya bisa dimatikan di Pengaturan. **Link Icons**, yang
+mengambil ikon dari situs tautan yang Anda salin, mati secara bawaan.
 
 ## Lisensi
 
