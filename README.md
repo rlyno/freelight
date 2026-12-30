@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/rlyno/freelight/releases/latest">
-    <img src="https://img.shields.io/badge/Unduh_v0.4.0-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Unduh Freelight v0.4.0">
+    <img src="https://img.shields.io/badge/Unduh_v0.4.1-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Unduh Freelight v0.4.1">
   </a>
   &nbsp;
   <a href="https://freelight.rlyno.web.id/">
@@ -124,8 +124,8 @@ Lihat fitur lengkap, demo, dan info terbaru di **[freelight.rlyno.web.id](https:
 
 > **Catatan macOS** — Karena Freelight didistribusikan gratis tanpa sertifikat Apple Developer
 > berbayar, langkah 3 menghapus tanda *quarantine* pada unduhan baru (alternatifnya lewat
-> **System Settings → Privacy & Security → Open Anyway**). Setelah memperbarui ke versi baru,
-> macOS meminta izin Accessibility sekali lagi: buka **Permissions** di Freelight, tekan
+> **System Settings → Privacy & Security → Open Anyway**). Bila memperbarui dari 0.4.0 atau lebih
+> lama, macOS meminta izin Accessibility sekali lagi: buka **Permissions** di Freelight, tekan
 > **Grant Access**, lalu nyalakan Freelight.
 
 ## Pintasan
